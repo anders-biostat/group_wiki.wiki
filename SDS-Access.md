@@ -46,12 +46,14 @@ Remarks:
 - If you disconnect your ethernet or WLAN and reconnect elsewhere (for example, when taking the laptop home), the open connection may cause Linux to hang. If that happens, kill sshfs.
 - To unmount, use `fusermount -u ~/sds`
 - On `papagei`, I have put a global script, called `sds`, to mount the SDS shares and one called `sds_unmount` to unmount them.
-- You need to be within the Uinversity network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
+
+You need to be within the University network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
 ```
 sshfs \
-  -o ssh_command='ssh -J username@bioquant.zmbh.uni-heidelberg.de' \
+  -o ssh_command='ssh -J username@bioquant.uni-heidelberg.de' \
   hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
 ```
+(Replace `xy123` with your Uni ID and `username` with your papagei login.)
 
 #### With SMB (Windows or Mac)
 
