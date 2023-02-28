@@ -48,7 +48,9 @@ Remarks:
 - On `papagei`, I have put a global script, called `sds`, to mount the SDS shares and one called `sds_unmount` to unmount them.
 - You need to be within the Uinversity network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
 ```
-sshfs -o ssh_command='ssh -J username@papagei.zmbh.uni-heidelberg.de' hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
+sshfs \
+  -o ssh_command='ssh -J username@bioquant.zmbh.uni-heidelberg.de' \
+  hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
 ```
 
 #### With SMB (Windows or Mac)
