@@ -20,7 +20,7 @@ To access our share, proceed as follows
 - Log in again with your Uni ID.
 - In the box "SDS@hd", choose "Registrieren", the fill out the form.
 - Wait a minute or two.
-- Go back to the page with the boxes. The box "SDS@hd" should now have the option "Dienstpasswort setzen" (choose service password)
+- Go back to the page with the boxes. The box "SDS@hd" should now have the option "Dienstpasswort setzen" ("choose service password")
 - Use it to set your password for accessing the storage.
 
 #### Connecting to the share
