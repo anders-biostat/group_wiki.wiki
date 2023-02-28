@@ -1,3 +1,6 @@
-## Research group "Biostatistics for omics data" at Bioquant
+# Research group "Biostatistics for omics data" at Bioquant
+# Internal Group Wiki
 
-### internal group wiki
+## Sysadmin knowledge
+
+* [SDS Access]
