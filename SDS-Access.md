@@ -23,9 +23,9 @@ To access our share, proceed as follows
 - Go back to the page with the boxes. The box "SDS@hd" should now have the option "Dienstpasswort setzen" ("choose service password")
 - Use it to set your password for accessing the storage.
 
-#### Connecting to the share
+### Connecting to the share
 
-##### With SFTP (Linux or Mac)
+#### With SFTP (Linux or Mac)
 
 - Use an SFTP client such as WinSCP (for Windows) or Cyberduck (for Mac).
 - Initiate a connection with the following parameters:
@@ -34,7 +34,7 @@ To access our share, proceed as follows
   - Username: `hd_` followed by you Uni ID (e.g. `hd_xy123`)
   - Password: The password you have set above
 
-##### With sshfs
+#### With sshfs
 
 `sshfs` allows you to mount the SDS shares within your home directory.
 
@@ -51,14 +51,14 @@ Remarks:
 sshfs -o ssh_command='ssh -J username@papagei.zmbh.uni-heidelberg.de' hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
 ```
 
-##### With SMB (Windows or Mac)
+#### With SMB (Windows or Mac)
 
 Using the "Connect to server" or "Map network drive" functions in Windows File Explorer or MacOS Finder, you can also connect to SDS:
 - Share name: `\\lsdf02.urz.uni-heidelberg.de\sd17l002`
 - Username: `BWSERVICESAD\hd_xy123` (where `xy123` is your UniID) 
 
 
-#### Organisation of our share
+### Organisation of our share
 
 Our share is organized as follows
 - In the directory `u` (for "users"), each of us can make a directory for themselves.
@@ -66,6 +66,6 @@ Our share is organized as follows
 - `sw` was meant for software but is defunct.
 - `heiarchive` is a staging directory to collect files to be archived with [HeiArchive](https://heiarchive.uni-heidelberg.de/).
 
-#### Cost
+### Cost
 
-The URZ charges us 0.25 ct per GB and month (i.e., about €30 per TB and year) (price of Feb 2023).
+The URZ charges us 0.25 ct per GB and month (i.e., about €30 per TB and year) (price of Feb 2023). We can ask for additional storage if needed.
