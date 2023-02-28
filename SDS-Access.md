@@ -23,4 +23,28 @@ To access our share, proceed as follows
 - Go back to the page with the boxes. The box "SDS@hd" should now have the option "Dienstpasswort setzen" (choose service password)
 - Use it to set your password for accessing the storage.
 
-####
+#### Connecting to the share
+
+##### With SFTP
+
+- Use an SFTP client such as WinSCP (for Windows) or Cyberduck (for Mac).
+- Initiate a connection with the following parameters:
+  - Server: `lsdf02-sshfs.urz.uni-heidelberg.de`
+  - Protocol: SFTP
+  - Username: `hd_` followed by you Uni ID (e.g. `hd_xy123`)
+  - Password: The password you have set above
+
+##### With sshfs
+
+`sshfs` allows you to mount the SDS shares within your home directory.
+
+- Create a mount point: `mkdir ~/sds`
+- Call `sshfs`: `sshfs hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds`
+
+Remarks:
+- I have some issues with losing connection. The options `-o reconnect -o ServerAliveInterval=3 -o ServerAliveCountMax=2 -o Ciphers=aes128-gcm@openssh.com -o intr` (right after the `sshfs`) may or may not help.
+- If you disconnect your ethernet or WLAN and reconnect elsewhere (for example, when taking the laptop home), the open connection may cause Linux to hang. If that happens, kill sshfs.
+- To unmount, use `fusermount -u ~/sds`
+- On `papagei`, I have put a global script, called `sds`, to mount the SDS shares and one called `sds_unmount` to unmount them.
+- You need to be within the Uinversity network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
+  sshfs -o ssh_command='ssh -J username@papagei.zmbh.uni-heidelberg.de' hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
