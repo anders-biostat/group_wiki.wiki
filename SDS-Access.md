@@ -25,7 +25,7 @@ To access our share, proceed as follows
 
 #### Connecting to the share
 
-##### With SFTP
+##### With SFTP (Linux or Mac)
 
 - Use an SFTP client such as WinSCP (for Windows) or Cyberduck (for Mac).
 - Initiate a connection with the following parameters:
@@ -47,4 +47,25 @@ Remarks:
 - To unmount, use `fusermount -u ~/sds`
 - On `papagei`, I have put a global script, called `sds`, to mount the SDS shares and one called `sds_unmount` to unmount them.
 - You need to be within the Uinversity network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
-  `sshfs -o ssh_command='ssh -J username@papagei.zmbh.uni-heidelberg.de' hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds`
+```
+sshfs -o ssh_command='ssh -J username@papagei.zmbh.uni-heidelberg.de' hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
+```
+
+##### With SMB (Windows or Mac)
+
+Using the "Connect to server" or "Map network drive" functions in Windows File Explorer or MacOS Finder, you can also connect to SDS:
+- Share name: `\\lsdf02.urz.uni-heidelberg.de\sd17l002`
+- Username: `BWSERVICESAD\hd_xy123` (where `xy123` is your UniID) 
+
+
+#### Organisation of our share
+
+Our share is organized as follows
+- In the directory `u` (for "users"), each of us can make a directory for themselves.
+- In `p` (for "projects"), we put directories for projects that involve more than one of us.
+- `sw` was meant for software but is defunct.
+- `heiarchive` is a staging directory to collect files to be archived with [HeiArchive](https://heiarchive.uni-heidelberg.de/).
+
+#### Cost
+
+The URZ charges us 0.25 ct per GB and month (i.e., about €30 per TB and year) (price of Feb 2023).
