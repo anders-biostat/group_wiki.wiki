@@ -3,5 +3,8 @@
 
 ## Sysadmin knowledge
 
+* [[[DENBI Cloud server]]
 * [[SDS Access]]
 * [[Using-a-ssh-jumphost-(to-use-DENBI-cloud-servers)]]
+
+## Group orga
