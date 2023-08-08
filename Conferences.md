@@ -48,7 +48,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36s>
 
 
-## Maths, Physics
+## Maths / Physics
 - **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
 
 - **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
