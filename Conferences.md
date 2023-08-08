@@ -13,22 +13,18 @@ test
 adfasdfasdf
 adfadsfd
 
-2 asdfs
-3 areas
-4afdas
+2. asdfs
+3. areas
+4.afdas
 
 - adfasdf
--afdf
 
 * sadfasdf
-*sdfadfasdf
 
 + afdas
-+adsadfasdf
 
 - adsfa
--adsfad
 
 * adfadfadf
-    adfadsfd
+adfadsfd
 
