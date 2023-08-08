@@ -7,24 +7,7 @@ This page lists current conferences of interest for the group. Please feel free 
 test
 
 > test
-> testseadf
 
-> sadfasdf
-adfasdfasdf
-adfadsfd
+- test
 
-2. asdfs
-3. areas
-4.afdas
-
-- adfasdf
-
-* sadfasdf
-
-+ afdas
-
-- adsfa
-
-* adfadfadf
-adfadsfd
 
