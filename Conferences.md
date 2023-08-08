@@ -50,11 +50,11 @@ This page lists current conferences of interest for the group in chronological o
 ### Maths, Physics
 - **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
 
-- **Statistics and Learning Theory in the Era of Artificial Intelligence** | 23-28 Jun 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2426/www_view>
+- **Statistics and Learning Theory in the Era of Artificial Intelligence** | 23-28 Jun 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2426/www_view>
 
-- **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
+- **Deep Learning for PDE-based Inverse Problems** | 27 Oct - 1 Nov 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2444/www_view>
 
-- **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
+- **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
 
 ### Interersting Courses/Program
 
