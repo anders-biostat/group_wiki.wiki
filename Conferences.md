@@ -34,12 +34,12 @@ This page lists current conferences of interest for the group in chronological o
 <https://www.vibconferences.be/events/spatial-omics>
 
 ---
-### Machine Learning
+## Machine Learning
 - **AI and biology** | 12-15 Mar 2024 - EMBO|EMBL Symposium - Heidelberg, Germany
 <https://www.embl.org/about/info/course-and-conference-office/events/ees24-01/#vf-tabs__section-overview>
 
 ---
-### Neurobiology
+## Neurobiology
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
 
@@ -48,7 +48,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36s>
 
 ---
-### Maths, Physics
+## Maths, Physics
 - **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
 
 - **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
