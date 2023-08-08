@@ -44,18 +44,23 @@ This page lists current conferences of interest for the group in chronological o
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
 
+- **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
+
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36s>
 
 
 ### Maths, Physics
+- **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
+
 - **Applications of Optimal Transportation** | 4-9 Feb 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany                                 <https://www.mfo.de/occasion/2406/www_view>
 
 - **Statistics and Learning Theory in the Era of Artificial Intelligence** | 23-28 Jun 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2426/www_view>
 
 - **Deep Learning for PDE-based Inverse Problems** | 27 Oct - 1 Nov 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2444/www_view>
 
-- **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
-
 ### Interersting Courses/Program
+ISAAC Newton Institute for Mathematical Sciences, Cambridge, UK
+BANFF International Research Station, Banff, Canada
+
 
 ---
