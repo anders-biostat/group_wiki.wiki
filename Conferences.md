@@ -11,6 +11,10 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Single Cell Analyses** | Nov 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 
+### Gene regulation
+- **Systems Biology: Global Regulation of Gene Expression** | 13-16 Jun 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
+<https://meetings.cshl.edu/meetings.aspx?meet=SYSTEMS&year=24>
+
 ### Spatial (Omics)
 - **Spatial Omics** | 13-14 Jun 2024 - VIB Conference Series - Ghent, Belgium
 <https://www.vibconferences.be/events/spatial-omics>
