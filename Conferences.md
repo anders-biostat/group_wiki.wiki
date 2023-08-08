@@ -1,6 +1,5 @@
 This page lists current conferences of interest for the group in chronological order. Please feel free to update and extent :)
 
----
 ### General Systems Biology / Bioinformatics
 - **Swedish Bioinformatics Workshop** | 6-7 Nov 2023 - Karolinska Institute - Stockholm, Sweden
 <http://sbw2023.eu>
