@@ -21,25 +21,24 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Single Cell Analyses** | Nov 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 
-
-### Gene regulation
+## Gene regulation
 - **Systems Biology: Global Regulation of Gene Expression** | 13-16 Jun 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 <https://meetings.cshl.edu/meetings.aspx?meet=SYSTEMS&year=24>
 
 - **Transcription and chromatin** | 24-27 Aug 2024 - EMBL Conference - Heidelberg, Germany
 <https://www.embl.org/about/info/course-and-conference-office/events/trm24-01/#vf-tabs__section-overview>
 
-
+---
 ### Spatial (Omics)
 - **Spatial Omics** | 13-14 Jun 2024 - VIB Conference Series - Ghent, Belgium
 <https://www.vibconferences.be/events/spatial-omics>
 
-
+---
 ### Machine Learning
 - **AI and biology** | 12-15 Mar 2024 - EMBO|EMBL Symposium - Heidelberg, Germany
 <https://www.embl.org/about/info/course-and-conference-office/events/ees24-01/#vf-tabs__section-overview>
 
-
+---
 ### Neurobiology
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
@@ -48,7 +47,7 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36s>
 
-
+---
 ### Maths, Physics
 - **PDE & Probability in interaction: functional inequalities, optimal transport and particle systems** | 22-26 Jan 2024 - CIRM - Marseille, France <https://conferences.cirm-math.fr/2988.html>
 
@@ -58,9 +57,9 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Deep Learning for PDE-based Inverse Problems** | 27 Oct - 1 Nov 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2444/www_view>
 
+---
 ### Interersting Courses/Program
 ISAAC Newton Institute for Mathematical Sciences, Cambridge, UK
 BANFF International Research Station, Banff, Canada
-
 
 ---
