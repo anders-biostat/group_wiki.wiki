@@ -1,14 +1,15 @@
 This page lists current conferences of interest for the group in chronological order. Please feel free to update and extent :)
 
-## General Systems Biology / Bioinformatics
+---
+### General Systems Biology / Bioinformatics
 - **Swedish Bioinformatics Workshop** | 6-7 Nov 2023 - Karolinska Institute - Stockholm, Sweden
 <http://sbw2023.eu>
 
 - **Applied Bioinformatics in Life Sciences** | 7-8 Mar 2024 - VIB Conference Series - Leuven, Belgium
 <https://www.vibconferences.be/events/applied-bioinformatics-in-life-sciences-5th-edition#speakers>
 
-
-## Single Cell (Omics)
+---
+### Single Cell (Omics)
 
 - **Innovations in Single Cell Omics** | May 2024 - Max Delbrück Center Symposium - Berlin, Germany
 
@@ -21,7 +22,8 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Single Cell Analyses** | Nov 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 
-## Gene regulation
+---
+### Gene regulation
 - **Systems Biology: Global Regulation of Gene Expression** | 13-16 Jun 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 <https://meetings.cshl.edu/meetings.aspx?meet=SYSTEMS&year=24>
 
