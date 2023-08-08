@@ -22,7 +22,7 @@ This page lists current conferences of interest for the group in chronological o
 
 
 ## Gene regulation
-- **Systems Biology: Global Regulation of Gene Expression** | 13-16 Jun 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
+- **Systems Biology: Global Regulation of Gene Expression** | 13-16 Mar 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 <https://meetings.cshl.edu/meetings.aspx?meet=SYSTEMS&year=24>
 
 - **Transcription and chromatin** | 24-27 Aug 2024 - EMBL Conference - Heidelberg, Germany
