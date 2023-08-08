@@ -58,7 +58,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Deep Learning for PDE-based Inverse Problems** | 27 Oct - 1 Nov 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2444/www_view>
 
 ---
-### Interersting Courses/Program
+### Interersting Courses/Programs
 ISAAC Newton Institute for Mathematical Sciences, Cambridge, UK
 
 BANFF International Research Station, Banff, Canada
