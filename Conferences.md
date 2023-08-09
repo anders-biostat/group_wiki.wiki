@@ -7,6 +7,9 @@ This page lists current conferences of interest for the group in chronological o
 - **Applied Bioinformatics in Life Sciences** | 7-8 Mar 2024 - VIB Conference Series - Leuven, Belgium
 <https://www.vibconferences.be/events/applied-bioinformatics-in-life-sciences-5th-edition#speakers>
 
+- **Quantitative biology to molecular mechanisms** | 19-22 Nov 2024 - EMBL Conference - Heidelberg, Germany
+<https://www.embl.org/about/info/course-and-conference-office/events/omx24-01/>
+
 
 ## Single Cell (Omics)
 - **Single Cell Analyses** | 8-11 Nov 2023 - Cold Spring Harbor Laboratory Meeting - New York, US
@@ -22,6 +25,12 @@ This page lists current conferences of interest for the group in chronological o
 
 
 ## Gene regulation
+- **Signaling through Chromatin** | 2-4 Oct 2023 - Symposium Grenoble Scientific Community - Grenoble, France
+<https://epigenetics.fr/sympo-iv-signaling-through-chromatin-oct-2-4-2023-grenoble-fr/>
+
+- **The non-coding genome** | 11-14 Oct 2023 - EMBO|EMBL Symposium - Heidelberg, Germany
+<https://www.embl.org/about/info/course-and-conference-office/events/ees23-10/>
+
 - **Systems Biology: Global Regulation of Gene Expression** | 13-16 Mar 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
 <https://meetings.cshl.edu/meetings.aspx?meet=SYSTEMS&year=24>
 
@@ -58,7 +67,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Deep Learning for PDE-based Inverse Problems** | 27 Oct - 1 Nov 2024 - Mathematisches Forschungsinstitut Oberwolfach - Oberwolfach-Walke, Germany <https://www.mfo.de/occasion/2444/www_view>
 
 ---
-### Interersting Courses/Programs
+## Interersting Courses/Programs
 ISAAC Newton Institute for Mathematical Sciences, Cambridge, UK
 
 BANFF International Research Station, Banff, Canada
