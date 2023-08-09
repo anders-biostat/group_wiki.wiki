@@ -57,7 +57,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
 
-- **Neurogenesis Conference - Implications for Lifelong Development and Disease ** | 8-11 Feb 2024 - Karolinska Institute - Cancun, Mexico
+- **Neurogenesis Conference - Implications for Lifelong Development and Disease ** | 8-11 Feb 2024 - Fusion Conference - Cancun, Mexico
 <https://www.fusion-conferences.com/conference/153>
 
 - **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
