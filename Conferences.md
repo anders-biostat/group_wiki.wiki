@@ -42,6 +42,9 @@ This page lists current conferences of interest for the group in chronological o
 - **Transcription and chromatin** | 24-27 Aug 2024 - EMBL Conference - Heidelberg, Germany
 <https://www.embl.org/about/info/course-and-conference-office/events/trm24-01/#vf-tabs__section-overview>
 
+- **Epigenetics Conference** | 10-13 Oct 2024 - Fusion Conference - St. Julians, Malta
+<https://www.fusion-conferences.com/conference/165>
+
 
 ## Spatial (Omics)
 - **Spatial Omics** | 13-14 Jun 2024 - VIB Conference Series - Ghent, Belgium
@@ -57,7 +60,7 @@ This page lists current conferences of interest for the group in chronological o
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
 
-- **Neurogenesis Conference - Implications for Lifelong Development and Disease** | 8-11 Feb 2024 - Fusion Conference - Cancun, Mexico
+- **Neurogenesis Conference** | 8-11 Feb 2024 - Fusion Conference - Cancun, Mexico
 <https://www.fusion-conferences.com/conference/153>
 
 - **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
