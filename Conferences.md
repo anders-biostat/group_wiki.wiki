@@ -4,8 +4,13 @@ This page lists current conferences of interest for the group in chronological o
 - **Swedish Bioinformatics Workshop** | 6-7 Nov 2023 - Karolinska Institute - Stockholm, Sweden
 <http://sbw2023.eu>
 
+- **International Conference on Systems Biology** | 8-12 Oct 2023 - UConn Health - Hartford, US
+<https://icsb2023.bioscience-ct.net/index.html>
+
 - **Applied Bioinformatics in Life Sciences** | 7-8 Mar 2024 - VIB Conference Series - Leuven, Belgium
 <https://www.vibconferences.be/events/applied-bioinformatics-in-life-sciences-5th-edition#speakers>
+
+- **ISMB/ECCB 2024** | 12-16 Jul 2024 - International Society for Computational Biology - Montreal, Canada
 
 - **Quantitative biology to molecular mechanisms** | 19-22 Nov 2024 - EMBL Conference - Heidelberg, Germany
 <https://www.embl.org/about/info/course-and-conference-office/events/omx24-01/>
@@ -51,6 +56,9 @@ This page lists current conferences of interest for the group in chronological o
 ## Neurobiology
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
+
+- **Neurogenesis Conference - Implications for Lifelong Development and Disease ** | 8-11 Feb 2024 - Karolinska Institute - Cancun, Mexico
+<https://www.fusion-conferences.com/conference/153>
 
 - **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
 
