@@ -25,6 +25,10 @@ To access our share, proceed as follows
 
 ### Connecting to the share
 
+#### Via web browser
+
+- Use this link: https://lsdf02-webdav.urz.uni-heidelberg.de/
+
 #### With SFTP (Linux or Mac)
 
 - Use an SFTP client such as WinSCP (for Windows) or Cyberduck (for Mac).
@@ -61,6 +65,9 @@ Using the "Connect to server" or "Map network drive" functions in Windows File E
 - Share name: `\\lsdf02.urz.uni-heidelberg.de\sd17l002`
 - Username: `BWSERVICESAD\hd_xy123` (where `xy123` is your UniID) 
 
+#### With WebDAV / Rclone
+
+[These instructions](https://wiki.bwhpc.de/e/SDS@hd/Access/WEBDAV) describe how to access the SDS shares via [WebDAV](https://en.wikipedia.org/wiki/WebDAV) and use this to mirror directories to your local drive using a tool called *Rclone*.
 
 ### Organisation of our share
 
