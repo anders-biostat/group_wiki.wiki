@@ -1,6 +1,6 @@
 A dynamic page to collect currently missing lab equipment to be ordered.
 
-### Adapters
+- ### Adapters
 Possible Options:
 - **UtechSmart** - 37.99 Euro: HDMI 4K@30Hz, Ethernet (RJ45-1000Mbps), 1x USB-C (100W power supply), 3 x USB 3.0
 <https://www.amazon.de/-/en/UtechSmart-Ethernet-Multiport-Compatible-Chromebook-gray/dp/B07H2ZS1B5/ref=cm_cr_arp_d_product_top?ie=UTF8>
