@@ -10,3 +10,5 @@ Possible Options:
 
 - **Lenovo** - 59.99 Euro: HDMI 4K@60Hz, VGA, Ethernet (RJ45-1000Mbps), 1 x USB 3.1
 <https://www.amazon.de/-/en/Multiport-Adapter-Compatible-Laptops-GX91A34575/dp/B0916F4ZBS/ref=sr_1_5?crid=3B88Q5PQ39Y7W&keywords=lenovo%2Bmultiport%2Badapter%2Bethernet&qid=1695213822&s=ce-de&sprefix=lenovo%2Bmultiport%2Badapter%2Bethernet%2Celectronics%2C81&sr=1-5&th=1>
+
+## USB-Stick
