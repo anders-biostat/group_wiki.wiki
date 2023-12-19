@@ -10,3 +10,4 @@
 ## Group orga
 
 * [[Conferences]]
+* [[Shopping List]]
