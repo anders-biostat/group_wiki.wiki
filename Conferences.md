@@ -56,12 +56,15 @@ This page lists current conferences of interest for the group in chronological o
 <https://www.embl.org/about/info/course-and-conference-office/events/ees24-01/#vf-tabs__section-overview>
 
 
-## Neurobiology
+## Neurobiology / Aging
 - **Developing Brains 2023** | 18-20 Oct 2023 - Karolinska Institute - Stockholm, Sweden
 <https://news.ki.se/calendar/developing-brains-2023>
 
 - **Neurogenesis Conference** | 8-11 Feb 2024 - Fusion Conference - Cancun, Mexico
 <https://www.fusion-conferences.com/conference/153>
+
+- **Developmental circuits in aging** | 9-12 Apr 2024 - EMBO Workshop - Nice, France
+<https://meetings.embo.org/event/24-aging>
 
 - **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
 
