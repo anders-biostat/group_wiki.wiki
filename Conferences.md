@@ -20,7 +20,8 @@ This page lists current conferences of interest for the group in chronological o
 - **Single Cell Analyses** | 8-11 Nov 2023 - Cold Spring Harbor Laboratory Meeting - New York, US
 <https://meetings.cshl.edu/meetings.aspx?meet=SINGLE&year=23>
 
-- **Innovations in Single Cell Omics** | May 2024 - Max Delbrück Center Symposium - Berlin, Germany
+- **Innovations in Single Cell Omics** | 27-28 May 2024 - CRG & Max Delbrück Center Conference - Barcelona, Spain
+<https://www.isco-conference.eu>
 
 - **Single Cell Biology** | 10-12 Jun 2024 - Wellcome Connecting Science Conference, - Hinxton, UK
 
