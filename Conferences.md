@@ -27,8 +27,7 @@ This page lists current conferences of interest for the group in chronological o
 
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36>
 
-- **Single Cell Analyses** | Nov 2024 - Cold Spring Harbor Laboratory Meeting - New York, US
-
+- **Frontiers in Single Cell Genomics** | 5-8 Nov 2024 - Cold Spring Harbor Asia conference - Awaji, Japan <https://www.csh-asia.org/?content/2359>
 
 ## Gene regulation
 - **Signaling through Chromatin** | 2-4 Oct 2023 - Symposium Grenoble Scientific Community - Grenoble, France
@@ -68,6 +67,8 @@ This page lists current conferences of interest for the group in chronological o
 <https://meetings.embo.org/event/24-aging>
 
 - **Molecular neurobiology** | 13-17 May 2024 - EMBO Workshop - Heraklion, Greece <https://coming-soon.embo.org/w24-10>
+
+- **Brain Tumor Meeting 2024** | 23-24 May 2024 - Max Delbrück Center Meeting - Berlin, Germany <https://www.mdc-berlin.de/news/events/brain-tumor-meeting-2024>
 
 - **Unlocking human brain complexity using 3D culture and single-cell omics** | 13-16 Oct 2024 - EMBO Workshop - Capri, Italy                                 <https://coming-soon.embo.org/w24-36>
 
