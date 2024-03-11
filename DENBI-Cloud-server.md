@@ -30,6 +30,6 @@ ssh -J <denbi_user_name>@denbi-jumphost-01.bioquant.uni-heidelberg.de <instance_
 - If you have not done that yet, install Jupyter with `pip install jupyter-lab`. You may want to do that in a Python virtual environment.
 - Activate the Python virtual environment.
 - Start Jupyter Lab with `jupyter-lab --ip 0.0.0.0 --port <port> --no-browser`
-- In your local computer's web browser, navigate to `http://127.0.0.1:<port>/lab?token=<token>", i.e., open the URL displayed by Jupyter on the console. (Two are displayed, choose the one containing 127.0.0.1.)
+- In your local computer's web browser, navigate to `http://127.0.0.1:<port>/lab?token=<token>`, i.e., open the URL displayed by Jupyter on the console. (Two are displayed, choose the one containing 127.0.0.1.)
 
 Explanation: The Jupyter server will listen for connection requests by web browsers on the specified port. When run locally, it then opens a browser window requesting a page from localhost at this port. As our browser is not on the same machine as our Jupyter instance, we need to ask ssh to forward the port: Because of the `-L` option, ssh will listen for connection requests on that port on your local client and forward them to the host machine. By default, Jupyter only accepts connections from localhost (127.0.0.1); the `--ip 0.0.0.0` tells it to accept incoming connections from all IPs. Finally, `--no-browser` instructs jupyter-lab to not try itself to open a browser window.
