@@ -1,4 +1,4 @@
-SDS@hd (Scientific Data Storage at Heidelberg) is a file server run by URZ for collaborative data.
+SDS@hd (Scientific Data Storage at Heidelberg) is a file server run by URZ (annd KIT) for collaborative data.
 
 To access our share, proceed as follows
 
