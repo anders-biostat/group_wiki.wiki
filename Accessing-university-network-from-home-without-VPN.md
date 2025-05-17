@@ -27,7 +27,7 @@ Now place the following two scripts somewhere in  your search path (and make the
 
 The first script activates the redirection. Call it, e.g., `redir_uhd_up`. You need to adjust two things:
 - in line 3, put your own username after `BQ_USERNAME=`
-- in line 4, put the path to the config file you have just stored
+- in line 4, put the path to the config file you have just stored after `REDSOCKS_CONFIG=`
 
 
 ```
