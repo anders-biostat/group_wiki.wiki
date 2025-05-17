@@ -7,6 +7,7 @@
 * [[SDS Access]]
 * [[Using-a-ssh-jumphost-(to-use-DENBI-cloud-servers)]]
 * [[Papagei]]
+* [[Accessing university network from home without VPN]]
 
 ## Group orga
 
