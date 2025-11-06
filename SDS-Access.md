@@ -7,36 +7,40 @@ To access our share, proceed as follows
 #### Joining the SDS share
 
 - Go to the [SDS@hd Management page](https://sds-hd.urz.uni-heidelberg.de/management/).
-- There, choose "Universität Heidelberg" and log in with your Uni ID.
+- There, choose "Universität Heidelberg" and log in with your Uni ID. If you do not have a Uni ID, you can also use credentials from any other European research insitution within the eduGAIN network. This includes DKFZ, EMBL, Institut Pasteur and most others.
 - Consent to the data transfer to access the actual SDS management page.
 - Choose "Mitarbeit Speichervorhaben" ("join a storage project")
 - Fill out the form:
   - Our Speichervorhaben (SV, storage project, i.e. share) has the "acronym" `sd17l002`
-  - Ask Simon for the password.
+  - Ask Simon for the password for joining.
 
-#### Setting the password
+#### Setting the access password
 
 - Go to the [BW Services page](https://bwservices.uni-heidelberg.de).
-- Log in again with your Uni ID.
+- Log in again with your Uni ID (or alternative credentials).
 - In the box "SDS@hd", choose "Registrieren", the fill out the form.
 - Wait a minute or two.
 - Go back to the page with the boxes. The box "SDS@hd" should now have the option "Dienstpasswort setzen" ("choose service password")
 - Use it to set your password for accessing the storage.
+- Take note of the "username for login" displayed on the Registry Info page. 
 
 ### Connecting to the share
 
-#### Via web browser
+For all the following, note:
+- Your username is the username from the Registry Info page. For UHD, it is `hd_` followed by you Uni ID (e.g. `hd_xy123`) .
+- Your password is the one you have set in the previous step.
+
+#### Access via web browser
 
 - Use this link: https://lsdf02-webdav.urz.uni-heidelberg.de/
 
-#### With SFTP (Linux or Mac)
+#### Access via SFTP (Linux or Mac)
 
-- Use an SFTP client such as WinSCP (for Windows) or Cyberduck (for Mac).
+- Use an SFTP client such as [WinSCP](https://winscp.net/eng/index.php) (for Windows) or [Cyberduck](https://cyberduck.io/) (for Mac).
 - Initiate a connection with the following parameters:
   - Server: `lsdf02-sshfs.urz.uni-heidelberg.de`
   - Protocol: SFTP
-  - Username: `hd_` followed by you Uni ID (e.g. `hd_xy123`)
-  - Password: The password you have set above
+  - Username and password: see above
 
 #### With sshfs
 
@@ -57,13 +61,13 @@ sshfs \
   -o ssh_command='ssh -J username@bioquant.uni-heidelberg.de' \
   hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
 ```
-(Replace `xy123` with your Uni ID and `username` with your papagei login.)
+(Replace `hd_xy123` with your username.)
 
 #### With SMB (Windows or Mac)
 
 Using the "Connect to server" or "Map network drive" functions in Windows File Explorer or MacOS Finder, you can also connect to SDS:
 - Share name: `\\lsdf02.urz.uni-heidelberg.de\sd17l002`
-- Username: `BWSERVICESAD\hd_xy123` (where `xy123` is your UniID) 
+- Username: `BWSERVICESAD\hd_xy123` (where `hd_xy123` is your username) 
 
 #### With WebDAV / Rclone
 
