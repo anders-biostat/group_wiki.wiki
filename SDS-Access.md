@@ -73,6 +73,14 @@ Using the "Connect to server" or "Map network drive" functions in Windows File E
 
 [These instructions](https://wiki.bwhpc.de/e/SDS@hd/Access/WEBDAV) describe how to access the SDS shares via [WebDAV](https://en.wikipedia.org/wiki/WebDAV) and use this to mirror directories to your local drive using a tool called *Rclone*.
 
+#### On the clusters
+
+On the Bioquant and curry clusters, the SDS shares are mounted at `/mnt/sds-hd`. To access them, you have to first get a "Kerberos ticket" by writing
+
+`kinit hd_xy123@BWSERVICES.UNI-HEIDELBERG.DE`
+
+where `hd_xy123` is your username. Use the service password. The ticket will be valid for about a day, and then you have to get a new one.
+
 ### Organisation of our share
 
 Our share is organized as follows
