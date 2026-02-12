@@ -13,6 +13,7 @@ To access our share, proceed as follows
 - Fill out the form:
   - Our Speichervorhaben (SV, storage project, i.e. share) has the "acronym" `sd17l002`
   - Ask Simon for the password for joining.
+- For the ERC PEPS project, we have a second share, with SV acronym `sd25j006`.
 
 #### Setting the access password
 
