@@ -56,10 +56,10 @@ Remarks:
 - To unmount, use `fusermount -u ~/sds`
 - On `papagei`, I have put a global script, called `sds`, to mount the SDS shares and one called `sds_unmount` to unmount them.
 
-You need to be within the University network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using papagei as jump host, as follows:
+You need to be within the University network to access SDS. However, if you are not and don't want to use VPN, you can still connect by using `appl1` as jump host, as follows:
 ```
 sshfs \
-  -o ssh_command='ssh -J username@bioquant.uni-heidelberg.de' \
+  -o ssh_command='ssh -J username@appl1.bioquant.uni-heidelberg.de' \
   hd_xy123@lsdf02-sshfs.urz.uni-heidelberg.de: ~/sds
 ```
 (Replace `hd_xy123` with your username.)
