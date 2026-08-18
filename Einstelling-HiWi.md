@@ -8,7 +8,7 @@ Für einen HiWi-Vertrag brauchen wir folgende Unterlagen:
 - falls gewünscht: Antrag auf Befreiung von der Rentenversicherung: [LBV-Formular 45201](https://lbv.landbw.de/documents/20181/42059/45201.pdf)
   - besonders sinnvoll für ausländische Studierende, die voraussichtlich nicht in Deutschland bleiben werden
 - Immatrikulationsbescheinigung
-- Kopie/Scan von Aufenthaltstitel und Zusatzblatt (nur bei Nicht-EU-Bürgern)
+- bei Nicht-EU-Bürgern: Kopie/Scan von Aufenthaltstitel und Zusatzblatt
 
 bei HiWis mit Abschluss außerdem:
 - Kopie/Scan der BSc-Urkunde
