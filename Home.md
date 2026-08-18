@@ -14,3 +14,4 @@
 
 * [[Conferences]]
 * [[Shopping List]]
+* [[Einstelling HiWi]]
