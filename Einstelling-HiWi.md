@@ -15,4 +15,6 @@ bei HiWis mit Abschluss außerdem:
   - falls der Abschluss aus dem Ausland ist: Information zum Studienverlauf (z.B. als kurzer Lebenslauf)
 - Aufstellung der Vorbeschäftigungszeiten: [ZUV-Formular 51702](https://backend.uni-heidelberg.de/de/dokumente/anlage-zum-antrag-auf-einstellung-weiterbeschaeftigung-angaben-zu-vorbeschaeftigungszeiten/download)
 
+----
+
 Tabelle mit HiWi-Stundensätzen: [hier](https://backend.uni-heidelberg.de/de/dokumente/hiwi-saetze-tabelle-2026-2027/download)
