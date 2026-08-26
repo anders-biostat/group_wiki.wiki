@@ -9,6 +9,7 @@
 * [[Papagei]]
 * [[Accessing university network from home without VPN]]
 * [[Jupyter-Hub on curry]]
+* [[Backup]]
 
 ## Group orga
 
